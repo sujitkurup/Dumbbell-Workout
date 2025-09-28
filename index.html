@@ -129,15 +129,15 @@ function beep(){ playTone(520, 0.22, 'sine', 0.25); }          // phase end
 // -------------------- Day queues --------------------
 const DAYS = {
   D1: { name: "Chest + Biceps", queue: [
-    {t:'reps', key:'floor_press', name:'Dumbbell Floor Press', sets:3, reps:'10–12'},
-    {t:'reps', key:'fly_floor',   name:'Dumbbell Fly (Floor)', sets:3, reps:'12'},
-    {t:'reps', key:'curl',        name:'Standing Biceps Curl', sets:3, reps:'10–12'},
-    {t:'reps', key:'hammer',      name:'Alternating Hammer Curl', sets:2, reps:'12'},
+    {t:'reps', key:'floor_press', name:'Dumbbell Floor Press', sets:3, reps:'15'},
+    {t:'reps', key:'fly_floor',   name:'Dumbbell Fly (Floor)', sets:3, reps:'10'},
+    {t:'reps', key:'curl',        name:'Standing Biceps Curl', sets:3, reps:'15'},
+    {t:'reps', key:'hammer',      name:'Alternating Hammer Curl', sets:2, reps:'15'},
     {t:'reps', key:'pushup',      name:'Push-ups (incline if needed)', sets:2, reps:'10'},
     {t:'time', key:'plank',       name:'Plank Hold', sets:2, secs:30},
   ]},
   D2: { name: "Legs + Core", queue: [
-    {t:'reps', key:'goblet_squat', name:'Goblet Squat', sets:3, reps:'12'},
+    {t:'reps', key:'goblet_squat', name:'Goblet Squat', sets:3, reps:'15'},
     {t:'reps', key:'db_deadlift',  name:'Dumbbell Deadlift', sets:3, reps:'10'},
     {t:'reps', key:'lunge_fw',     name:'Forward Lunge (each leg)', sets:2, reps:'10/leg'},
     {t:'reps', key:'calf_raise',   name:'Standing Calf Raise', sets:2, reps:'15'},
@@ -146,10 +146,10 @@ const DAYS = {
     {t:'reps', key:'crunch',       name:'Crunch / Sit-up', sets:2, reps:'15'},
   ]},
   D3: { name: "Shoulders + Back", queue: [
-    {t:'reps', key:'shoulder_press', name:'Dumbbell Shoulder Press', sets:3, reps:'10'},
+    {t:'reps', key:'shoulder_press', name:'Dumbbell Shoulder Press', sets:3, reps:'15'},
     {t:'reps', key:'lat_raise',      name:'Lateral Raise', sets:3, reps:'12'},
     {t:'reps', key:'front_raise',    name:'Front Raise', sets:2, reps:'10'},
-    {t:'reps', key:'row',            name:'Bent-Over Row', sets:3, reps:'10'},
+    {t:'reps', key:'row',            name:'Bent-Over Row', sets:3, reps:'15'},
     {t:'reps', key:'rev_fly',        name:'Reverse Fly', sets:2, reps:'12'},
     {t:'reps', key:'shrug',          name:'Shrugs', sets:2, reps:'15'},
     {t:'time', key:'superman',       name:'Superman Hold', sets:2, secs:20},
